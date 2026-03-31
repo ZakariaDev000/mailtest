@@ -1,0 +1,26 @@
+{
+  "name": "mailtest",
+  "version": "1.0.0",
+  "description": "Email address validator - format, MX records, disposable domain detection",
+  "main": "dist/index.js",
+  "bin": {
+    "mailtest": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "email",
+    "validation",
+    "mx",
+    "disposable",
+    "cli"
+  ],
+  "author": "Zakaria Kone",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2"
+  }
+}
